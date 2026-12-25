@@ -16,7 +16,7 @@ func Filter[V any](collection []V, predicate func(item V, index int) bool) []V {
 	return lo.Filter(collection, predicate)
 }
 
-// Map iterates through the collection and returns a slice with the values converted though the iteratee.
+// Map iterates through the collection and returns a slice with the values converted through the iteratee.
 func Map[T any, R any](collection []T, iteratee func(item T, index int) R) []R {
 	return lo.Map(collection, iteratee)
 }
@@ -96,7 +96,7 @@ func FlatMap[T any, R any](collection []T, iteratee func(item T, index int) []R)
 	return lo.FlatMap(collection, iteratee)
 }
 
-// PickByKeys returns same map type filtered by given keys.
+// PickByKeys returns the same map type filtered by given keys.
 func PickByKeys[K comparable, V any, Map ~map[K]V](in Map, keys []K) Map {
 	return lo.PickByKeys(in, keys)
 }
