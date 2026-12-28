@@ -1,5 +1,9 @@
 # Changelog
 
+## [v1.0.9](https://github.com/hatena/godash/compare/v1.0.8...v1.0.9) - 2026-12-28
+
+- Bump the weekly-batch group with 3 updates by @dependabot[bot] in https://github.com/hatena/godash/pull/59
+
 ## [v1.0.8](https://github.com/hatena/godash/compare/v1.0.7...v1.0.8) - 2026-12-25
 
 - Bump Songmu/tagpr from 1.9.0 to 1.21.1 by @dependabot[bot] in https://github.com/hatena/godash/pull/49
